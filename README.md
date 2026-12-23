@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sanskrati Gupta 👋
 
-<!--
-**sanskratigupta19-sketch/sanskratigupta19-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electrical Engineering | Model-Based Design
 
-Here are some ideas to get you started:
+I am an Electrical Engineering undergraduate interested in engineering research, modelling and simulation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Areas of Interest
+
+- Battery Management Systems
+- Electric Drives
+- Power Electronics
+- Model-Based Design
+- SOC & SOH Estimation
+
+## 🛠️ Technical Skills
+
+- MATLAB
+- Simulink
+- Simscape Electrical
+- Arduino
+
+## 🔬 Currently Exploring
+
+- Battery Degradation Analysis
+- Machine Learning for Battery Health Prediction
+- Engineering System Modelling
+
+---
+
+*Learn. Build. Experiment. Improve.*
